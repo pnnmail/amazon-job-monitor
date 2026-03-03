@@ -1,0 +1,4 @@
+undetected-chromedriver
+selenium
+python-telegram-bot
+python-dotenv
